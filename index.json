@@ -881,6 +881,23 @@
           }
         }
       ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-security-guide",
+      "title": {
+        "en": "Security hard skills",
+        "ms": "Kemahiran keselamatan"
+      },
+      "description": {
+        "en": "Injects a ten-rule security curriculum into every DSH agent and adds an on-demand OWASP/ASVS guidance tool (index/get/check). Zero dependencies, read-only.",
+        "ms": "Menyuntik kurikulum 10 peraturan keselamatan ke setiap agent DSH dan menambah tool rujukan OWASP/ASVS (index/get/check). Zero dependency, read-only."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide"
+      },
+      "versions": []
     }
   ]
 }
