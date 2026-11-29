@@ -556,14 +556,23 @@
         "ms": "dsh-playwright"
       },
       "description": {
-        "en": "Preview: session-isolated Microsoft Edge automation. Each DSH session owns one pinned Playwright MCP stdio child and its own isolated Edge; no shared personal browser. Requires installed Edge.",
-        "ms": "Pratonton: automasi Microsoft Edge terasing per sesi DSH. Setiap sesi DSH memiliki satu child Playwright MCP (versi disemat) dan Edge terasing sendiri; tiada kongsi pelayar peribadi. Memerlukan Edge dipasang."
+        "en": "Preview: session-isolated Microsoft Edge automation with a machine-wide broker. Each DSH session owns its own Playwright MCP and Edge plus a persistent login profile; new browsers are admitted by real resources and queue instead of evicting another session's browser. Requires installed Edge.",
+        "ms": "Pratonton: automasi Microsoft Edge terasing per sesi DSH dengan broker mesin-wide. Setiap sesi memiliki Playwright MCP dan Edge sendiri serta profil log masuk yang kekal; pelayar baharu diterima ikut sumber sebenar dan menunggu dalam baris gilir, bukan menutup pelayar sesi lain. Memerlukan Edge dipasang."
       },
       "author": "aminfaudzi",
       "repository": {
         "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright"
       },
       "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1795980008,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "1c08b6421ad1c7141f2328ec593bf9ec29c00e34"
+          }
+        },
         {
           "version": "0.4.4",
           "publishTimestamp": 1795543807,
