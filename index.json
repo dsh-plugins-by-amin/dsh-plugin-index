@@ -897,7 +897,17 @@
       "repository": {
         "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide"
       },
-      "versions": []
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795935036,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
+            "commit": "42dd21b5cf770819ae22c4e5665615cca1638a59"
+          }
+        }
+      ]
     }
   ]
 }
