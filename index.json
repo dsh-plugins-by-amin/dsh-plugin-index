@@ -920,6 +920,33 @@
           }
         }
       ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-brave-mcp",
+      "title": {
+        "en": "Brave Search MCP",
+        "ms": "Brave Search MCP"
+      },
+      "description": {
+        "en": "Mounts the Brave Search MCP server (brave_web_search) through the DSH MCP client, with credential templates and inject: tools/credentials. Configuration-only bundle; no Host code.",
+        "ms": "Memasang server MCP Brave Search (brave_web_search) melalui DSH MCP client, dengan template credential dan inject: tools/credentials. Bundle config-only; tiada kod Host."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795944565,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
+            "commit": "4e9da6dd1141b94015933869aaf1bfadd1d37344"
+          }
+        }
+      ]
     }
   ]
 }
