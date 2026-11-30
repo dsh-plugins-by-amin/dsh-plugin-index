@@ -565,6 +565,15 @@
       },
       "versions": [
         {
+          "version": "0.5.1",
+          "publishTimestamp": 1796001071,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "d6fb0b950e2861dd19c4f042cbc62149612adda6"
+          }
+        },
+        {
           "version": "0.5.0",
           "publishTimestamp": 1795980008,
           "source": {
