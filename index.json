@@ -156,7 +156,7 @@
         "en": "DSH SDLC Bridge"
       },
       "description": {
-        "en": "SDLC V2 Bridge with version-independent, source-declared P3 UI/UX visual capability validation; P3/P5 governed implementation, P6 UAT, P7 release and P8 service. Uses existing source tracking and owner approval gates."
+        "en": "SDLC V2 Bridge: SharePoint-authoritative SDLC documents and GitHub engineering evidence, evidence-based phase completion without redundant administrative gates, version-independent P3 UI/UX capability validation, full-stack P5 implementation assurance, P6 UAT, P7 release and P8 service continuity."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/dsh-sdlc-bridge",
@@ -164,6 +164,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-sdlc-bridge"
       },
       "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796030817,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-sdlc-bridge",
+            "commit": "289c7c01337ddba584a3b3c1a294f57b90cb66d5"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
         {
           "version": "0.1.14",
           "publishTimestamp": 1795526702,
