@@ -959,6 +959,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/amins-dsh-sdlc",
+      "title": {
+        "en": "Amin's DSH SDLC",
+        "ms": "Amin's DSH SDLC"
+      },
+      "description": {
+        "en": "Outcome-based documentation and documentation-oriented development. Twelve native SDLC skills for modular, context-rich planning, front-end-first mock processes, engineering, testing and maintenance. Release candidate; no legacy Bridge dependency.",
+        "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Dua belas skill native SDLC untuk perancangan modular, front end dengan mock processes, engineering, testing dan maintenance. Release candidate tanpa kebergantungan Bridge lama."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc"
+      },
+      "versions": [
+        {
+          "version": "1.0.0-rc.1",
+          "publishTimestamp": 1796150994,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "b3b52321437b4fedd6048f4b6949268301e64150"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
     }
   ]
 }
