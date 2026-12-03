@@ -781,6 +781,18 @@
       },
       "versions": [
         {
+          "version": "1.0.0-rc.2",
+          "publishTimestamp": 1796312819,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "14ab7011cd7ebcf0ee7ab39c4abcbd018c7f5e8b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
           "version": "1.0.0-rc.1",
           "publishTimestamp": 1796150994,
           "source": {
