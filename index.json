@@ -522,7 +522,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-            "commit": "c03576e"
+            "commit": "c03576eb351530653649801b4dd56a7f672fc33b"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
@@ -702,7 +702,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
-            "commit": "a646f75b"
+            "commit": "a646f750d2705657355c9ed6159ab3c5852d4351"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
