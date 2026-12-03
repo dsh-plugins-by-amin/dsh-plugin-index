@@ -6,3 +6,5 @@
 - Read back published commit and current main, validate whole index and confirm intended change and preservation of unrelated entries. Do not claim Desktop Discover acceptance without actual runtime evidence.
 - Run node --test scripts/index.test.mjs and node scripts/validate-index.mjs before editing publishing scripts. Optional full historic remote audit: node scripts/validate-index.mjs --remote; report failures separately, never automatically delete or rewrite historical entries.
 - Keep no new runtime dependency, plugin, CI workflow, or governance engine. This is release engineering only.
+
+- Preserve standalone updater compatibility: some existing release workflows fetch only update-index.mjs. Keep validation logic in that file; the validator CLI imports it.
