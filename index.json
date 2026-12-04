@@ -849,8 +849,8 @@
     "ms": "Amin's AI Agents Swarming"
    },
    "description": {
-    "en": "Direct-first everyday assistance; adaptive collaboration for large tasks. Seven optional skills, no runtime enforcement.",
-    "ms": "Tugasan biasa dibuat terus oleh Main; kolaborasi adaptif untuk kerja besar. Tujuh skill pilihan tanpa sekatan runtime."
+    "en": "Amin's Rules: Routine/Light direct-first, Simple focused swarm, Advance/Sophisticated strategic swarms. Request-aware collaboration, seven optional skills, no runtime locks.",
+    "ms": "Amin's Rules: Routine/Light terus oleh Main, Simple focused swarm, Advance/Sophisticated strategic swarms. Kolaborasi mengikut request, tujuh skill pilihan, tanpa runtime lock."
    },
    "author": "aminfaudzi",
    "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -858,6 +858,18 @@
     "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
    },
    "versions": [
+    {
+     "version": "1.0.0",
+     "publishTimestamp": 1796387131,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "commit": "186c8595bc8313edba37b5607463e682e8bc9824"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0"
+     }
+    },
     {
      "version": "0.2.0-rc.2",
      "publishTimestamp": 1796380925,
