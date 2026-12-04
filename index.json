@@ -849,8 +849,8 @@
     "ms": "Amin's AI Agents Swarming"
    },
    "description": {
-    "en": "Release candidate: same-provider native agent orchestration, specialist task ownership, closed-loop delegation and covered runtime guardrails. Standalone with or without SDLC. Desktop compatibility verification required.",
-    "ms": "Release candidate: orchestration agent native daripada provider yang sama, ownership specialist, closed-loop delegation dan guardrails runtime. Standalone dengan atau tanpa SDLC. Perlu pengesahan keserasian Desktop."
+    "en": "Adaptive agent collaboration intelligence: native behavioural guidance and seven on-demand orchestration skills, no runtime enforcement. Desktop behavioural verification required.",
+    "ms": "Panduan kolaborasi agent dinamik dan tujuh skill orchestration on-demand tanpa sekatan runtime. Pengesahan behaviour Desktop diperlukan."
    },
    "author": "aminfaudzi",
    "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -858,6 +858,18 @@
     "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
    },
    "versions": [
+    {
+     "version": "0.2.0-rc.1",
+     "publishTimestamp": 1796380162,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "commit": "886eeb21fa2bf9cb0c15297db1acfc4468c0d2c8"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0"
+     }
+    },
     {
      "version": "0.1.2-rc.1",
      "publishTimestamp": 1796368636,
