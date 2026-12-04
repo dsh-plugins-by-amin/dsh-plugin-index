@@ -841,6 +841,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "title": {
+        "en": "Amin's AI Agents Swarming",
+        "ms": "Amin's AI Agents Swarming"
+      },
+      "description": {
+        "en": "Release candidate: same-provider native agent orchestration, specialist task ownership, closed-loop delegation and covered runtime guardrails. Standalone with or without SDLC. Desktop compatibility verification required.",
+        "ms": "Release candidate: orchestration agent native daripada provider yang sama, ownership specialist, closed-loop delegation dan guardrails runtime. Standalone dengan atau tanpa SDLC. Perlu pengesahan keserasian Desktop."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
+      },
+      "versions": [
+        {
+          "version": "0.1.0-rc.1",
+          "publishTimestamp": 1796349153,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "cb9c8de4ef19805033271d1670d46d85b860d71c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
     }
   ]
 }
