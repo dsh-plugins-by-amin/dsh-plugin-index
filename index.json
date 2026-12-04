@@ -849,8 +849,8 @@
     "ms": "Amin's AI Agents Swarming"
    },
    "description": {
-    "en": "Adaptive agent collaboration intelligence: native behavioural guidance and seven on-demand orchestration skills, no runtime enforcement. Desktop behavioural verification required.",
-    "ms": "Panduan kolaborasi agent dinamik dan tujuh skill orchestration on-demand tanpa sekatan runtime. Pengesahan behaviour Desktop diperlukan."
+    "en": "Direct-first everyday assistance; adaptive collaboration for large tasks. Seven optional skills, no runtime enforcement.",
+    "ms": "Tugasan biasa dibuat terus oleh Main; kolaborasi adaptif untuk kerja besar. Tujuh skill pilihan tanpa sekatan runtime."
    },
    "author": "aminfaudzi",
    "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -858,6 +858,18 @@
     "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
    },
    "versions": [
+    {
+     "version": "0.2.0-rc.2",
+     "publishTimestamp": 1796380925,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "commit": "3de6a2082701d60aa7ca6eb9eefde6825134360a"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0"
+     }
+    },
     {
      "version": "0.2.0-rc.1",
      "publishTimestamp": 1796380162,
