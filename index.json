@@ -687,8 +687,8 @@
         "ms": "DSH Coding Hooks"
       },
       "description": {
-        "en": "Coding discipline hooks: enforce read-before-edit so agent edits are grounded in actually-read file content.",
-        "ms": "Hook disiplin coding: paksa read-before-edit supaya edit agent berasaskan kandungan fail yang benar-benar dibaca."
+        "en": "Native schema-aware dispatch validation, read-before-edit and optional native-identity write scope. No spawn/session lock.",
+        "ms": "Validasi dispatch mengikut schema native, read-before-edit dan write scope mengikut identiti native. Tiada sekatan spawn atau sesi."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
@@ -696,6 +696,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks"
       },
       "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1796442797,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "8d3dd7c13557a63d6f06958755e662a2c2aa7248"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1796314649,
@@ -849,8 +861,8 @@
         "ms": "Amin's AI Agents Swarming"
       },
       "description": {
-        "en": "Amin's Rules: outcome-first classification, Routine/Light direct-first, early delegation for Simple/Advance/Sophisticated. Seven optional skills, no runtime locks.",
-        "ms": "Amin's Rules: klasifikasi mengikut keseluruhan outcome, Routine/Light direct-first, delegation awal untuk Simple/Advance/Sophisticated. Tujuh skill pilihan, tanpa runtime lock."
+        "en": "Native scoped Main/child orchestration, capability-aware delegation and independent workstreams; seven optional skills, no runtime locks.",
+        "ms": "Orchestration Main/child mengikut scope native, delegation berdasarkan capability dan workstream bebas; tujuh skill pilihan, tanpa runtime lock."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -858,6 +870,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1796443260,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "cb33e535efa97f61a4a4df965951214b4a1ff4c0"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
         {
           "version": "1.0.1",
           "publishTimestamp": 1796440830,
