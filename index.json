@@ -1,1008 +1,1020 @@
 {
- "format": 1,
- "title": {
-  "en": "DSH Plugins by Amin"
- },
- "description": {
-  "en": "Plugins maintained by the dsh-plugins-by-amin org. Install through the Discover tab."
- },
- "plugins": [
-  {
-   "name": "@dsh-plugins-by-amin/dsh-affinity",
-   "title": {
-    "en": "DSH Affinity",
-    "ms": "DSH Affinity"
-   },
-   "description": {
-    "en": "Native Affinity by Canva MCP tools and in-app SDK documentation over a local connection. No community skills bundled. Requires Affinity MCP enabled and Node.js 22+.",
-    "ms": "Tools MCP asal Affinity by Canva dan dokumentasi SDK dalam app melalui sambungan tempatan. Tiada skill komuniti. Memerlukan Affinity MCP dan Node.js 22+."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-affinity",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-affinity"
-   },
-   "versions": [
-    {
-     "version": "1.0.0",
-     "publishTimestamp": 1794074487,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-affinity",
-      "commit": "0cfd50d01acdba4ac87935f41360ef89f94e4725"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
+  "format": 1,
+  "title": {
+    "en": "DSH Plugins by Amin"
   },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-notify",
-   "title": {
-    "en": "dsh-notify"
-   },
-   "description": {
-    "en": "Windows toast notifications for DSH: activity fully done (incl. subagents), pending approvals, and tool errors. Zero npm dependencies."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-notify",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-notify"
-   },
-   "versions": [
-    {
-     "version": "2.1.0",
-     "publishTimestamp": 1794528418,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
-      "commit": "d7a654214e3c3a83781d204dc50c8d503eab7551"
-     }
-    },
-    {
-     "version": "2.0.4",
-     "publishTimestamp": 1793958103,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
-      "commit": "372405ffee52d974ea061dad40d4b874b1ce5001"
-     }
-    },
-    {
-     "version": "2.0.3",
-     "publishTimestamp": 1793957250,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
-      "commit": "ddbe3a6831aa8e461e30bf1981fa614444df0727"
-     }
-    },
-    {
-     "version": "2.0.2",
-     "publishTimestamp": 1793957098,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
-      "commit": "b5843419bc58fa35078c7917b565a53fd106f5e7"
-     }
-    }
-   ]
+  "description": {
+    "en": "Plugins maintained by the dsh-plugins-by-amin org. Install through the Discover tab."
   },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-keyring",
-   "title": {
-    "en": "Keyring"
-   },
-   "description": {
-    "en": "Secure API token store for DSH: save, rotate, delete, and use tokens (Cloudflare and any other service) without exposing values in chat or logs. Requests are allowlisted per token; disabling the plugin cuts access, and the wipe tool clears all data."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring"
-   },
-   "versions": [
+  "plugins": [
     {
-     "version": "1.1.1",
-     "publishTimestamp": 1794369604,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
-      "commit": "9c5d4f78d109c3249bfe3f1af08f84f444d03727"
-     }
+      "name": "@dsh-plugins-by-amin/dsh-affinity",
+      "title": {
+        "en": "DSH Affinity",
+        "ms": "DSH Affinity"
+      },
+      "description": {
+        "en": "Native Affinity by Canva MCP tools and in-app SDK documentation over a local connection. No community skills bundled. Requires Affinity MCP enabled and Node.js 22+.",
+        "ms": "Tools MCP asal Affinity by Canva dan dokumentasi SDK dalam app melalui sambungan tempatan. Tiada skill komuniti. Memerlukan Affinity MCP dan Node.js 22+."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-affinity",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-affinity"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1794074487,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-affinity",
+            "commit": "0cfd50d01acdba4ac87935f41360ef89f94e4725"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
     },
     {
-     "version": "1.1.0",
-     "publishTimestamp": 1794368990,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
-      "commit": "bdeceee2494bec307267509ef51cda62caf04a13"
-     }
+      "name": "@dsh-plugins-by-amin/dsh-notify",
+      "title": {
+        "en": "dsh-notify"
+      },
+      "description": {
+        "en": "Windows toast notifications for DSH: activity fully done (incl. subagents), pending approvals, and tool errors. Zero npm dependencies."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-notify",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-notify"
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1794528418,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
+            "commit": "d7a654214e3c3a83781d204dc50c8d503eab7551"
+          }
+        },
+        {
+          "version": "2.0.4",
+          "publishTimestamp": 1793958103,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
+            "commit": "372405ffee52d974ea061dad40d4b874b1ce5001"
+          }
+        },
+        {
+          "version": "2.0.3",
+          "publishTimestamp": 1793957250,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
+            "commit": "ddbe3a6831aa8e461e30bf1981fa614444df0727"
+          }
+        },
+        {
+          "version": "2.0.2",
+          "publishTimestamp": 1793957098,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
+            "commit": "b5843419bc58fa35078c7917b565a53fd106f5e7"
+          }
+        }
+      ]
     },
     {
-     "version": "1.0.2",
-     "publishTimestamp": 1794067687,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
-      "commit": "66fc27a72854579f68b19276af06e1f52aae7ad4"
-     }
+      "name": "@dsh-plugins-by-amin/dsh-keyring",
+      "title": {
+        "en": "Keyring"
+      },
+      "description": {
+        "en": "Secure API token store for DSH: save, rotate, delete, and use tokens (Cloudflare and any other service) without exposing values in chat or logs. Requests are allowlisted per token; disabling the plugin cuts access, and the wipe tool clears all data."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring"
+      },
+      "versions": [
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1794369604,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
+            "commit": "9c5d4f78d109c3249bfe3f1af08f84f444d03727"
+          }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1794368990,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
+            "commit": "bdeceee2494bec307267509ef51cda62caf04a13"
+          }
+        },
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1794067687,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
+            "commit": "66fc27a72854579f68b19276af06e1f52aae7ad4"
+          }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1794033658,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
+            "commit": "73a0673287e68705fe00824115666d00b9cf4536"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1794024457,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
+            "commit": "2a4eb289441615279ea60285f4cff298abd70a3a"
+          }
+        }
+      ]
     },
     {
-     "version": "1.0.1",
-     "publishTimestamp": 1794033658,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
-      "commit": "73a0673287e68705fe00824115666d00b9cf4536"
-     }
+      "name": "@dsh-plugins-by-amin/dsh-repo-2-workspace",
+      "title": {
+        "en": "Workspace dari GitHub",
+        "ms": "Workspace dari GitHub"
+      },
+      "description": {
+        "en": "Sidebar panel that clones a GitHub repository into the folder you pick every time (no default), registers the folder as a DSH workspace, and opens a new session in it. Also exposes the repo2workspace_clone tool to agents with the same no-default destination rule.",
+        "ms": "Panel sidebar yang clone repo GitHub ke folder yang kau pilih setiap kali (tiada default), daftar folder itu sebagai workspace DSH, dan terus buka sesi baru di dalamnya. Tool repo2workspace_clone turut didedahkan kepada agent dengan peraturan sama: destinasi tiada default."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1794211222,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "dc6475624b6509b4de219ca9897ce46d6c1e0dbb"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.5",
+          "publishTimestamp": 1794131034,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "7ad02d74dcd1034abb2267affa290ed8c40cf942"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1794130608,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "8675f994c4e42a5ed8d7ce6ca91e1148329d8750"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1794130138,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "f67ca9e4d20b9759751e6e1a985c2779043c29e4"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1794129804,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "27dbb573a282b35121b3d03722c557af33efaeb5"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1794129743,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "bc9a298f16602453d978df2eaca59322053f83ef"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1794129561,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
+            "commit": "0a6cea0bd6f18cfa3ea8bfba48990121ce7efeda"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
     },
     {
-     "version": "1.0.0",
-     "publishTimestamp": 1794024457,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-keyring",
-      "commit": "2a4eb289441615279ea60285f4cff298abd70a3a"
-     }
+      "name": "@dsh-plugins-by-amin/dsh-engineering-practices",
+      "title": {
+        "en": "DSH Engineering Practices",
+        "ms": "DSH Engineering Practices"
+      },
+      "description": {
+        "en": "Skill-first DSH engineering with preserved Superpowers-derived test-first, systematic debugging, code review and verification; five selective security, pentest, performance and forensics skills plus one subordinate workbench. v0.4.1 restores complete regression checks. Bridge v0.1.12 owns P3/P5/P8 governance.",
+        "ms": "Engineering skills DSH secara terpilih; mengekalkan Superpowers-derived test-first, debugging, code review dan verification, serta lima skills keselamatan, pentest, performance dan forensic. v0.4.1 membetulkan regression tests penuh. Bridge v0.1.12 mengawal P3/P5/P8."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices"
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1794491584,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "c8ccdc9b28c0d387dcf73a2301b470b6e46bab1e"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1794490326,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "426b527f2ce6ecc919c62b7657cc4ebadad73792"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1794488400,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "2361b94a1f7238d1f6050efc7a7803b76b41ce47"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1794486000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "1d3779d5d1f401fed12c2f5dc060902e5c464104"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1794485400,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "8716874ade801117ca08d37b590c39631d7cf462"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794367131,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "dd15a5a61149fca59ef53821fc05c684b90baf1a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-language",
+      "title": {
+        "en": "Language (BM)"
+      },
+      "description": {
+        "en": "Injects a Malaysian language contract (BM + English, no Indonesian) into the core system prompt of every session. One compact rule, no tools, no UI.",
+        "ms": "Suntik kontrak bahasa Malaysia (BM + English, tiada Indonesia) ke tengah system prompt setiap sesi. Satu peraturan padat, tiada tool."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-language",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-language"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1794438880,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-language",
+            "commit": "2dd3b446de0369a3dec0bd14cdbd6f1577b0fa0e"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1794370008,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-language",
+            "commit": "04880cfa67cb342581cb801ceff47d242333abb8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-playwright",
+      "title": {
+        "en": "dsh-playwright",
+        "ms": "dsh-playwright"
+      },
+      "description": {
+        "en": "Preview: session-isolated Microsoft Edge automation with a machine-wide broker. Each DSH session owns its own Playwright MCP and Edge plus a persistent login profile; new browsers are admitted by real resources and queue instead of evicting another session's browser. Requires installed Edge.",
+        "ms": "Pratonton: automasi Microsoft Edge terasing per sesi DSH dengan broker mesin-wide. Setiap sesi memiliki Playwright MCP dan Edge sendiri serta profil log masuk yang kekal; pelayar baharu diterima ikut sumber sebenar dan menunggu dalam baris gilir, bukan menutup pelayar sesi lain. Memerlukan Edge dipasang."
+      },
+      "author": "aminfaudzi",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright"
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1796001071,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "d6fb0b950e2861dd19c4f042cbc62149612adda6"
+          }
+        },
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1795980008,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "1c08b6421ad1c7141f2328ec593bf9ec29c00e34"
+          }
+        },
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1795543807,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "f0938c80208493341bfafeb5eb074b5a5ef0d390"
+          }
+        },
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1794463542,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "ba7ebaceb2535909534a10706c26e2aac0dec31d"
+          }
+        },
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1794461410,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "713d9272a1087d35653d8cadb190ab1a61fae4ab"
+          }
+        },
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1794458022,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "11a9226be7cea2b1f6777d8972a4b428e87242d0"
+          }
+        },
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1794415123,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "8ba2507ff48667e28b77cf0769a63de72b3c65cb"
+          }
+        }
+      ],
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-playwright"
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-ui-ux-craft",
+      "title": {
+        "en": "DSH UI/UX Craft",
+        "ms": "DSH UI/UX Craft"
+      },
+      "description": {
+        "en": "Seven DSH skills plus a deterministic audit for interfaces that hold up: a shared context/decision model (13 environment axes, 4 composition classes, component-relationship and shape-change laws, trade-off tables), token architecture, state cascade, composition, responsive adaptation, visual critique and accessibility. Includes ui-audit (R01-R20) and taste-loop.",
+        "ms": "Tujuh skill DSH dan audit deterministik untuk antara muka yang bertahan: model keputusan yang dikongsi (13 paksi persekitaran, 4 kelas komposisi, hukum hubungan komponen dan perubahan bentuk, jadual trade-off), seni bina token, kontrak keadaan, komposisi, adaptasi responsif, kritik visual dan kebolehcapaian. Termasuk ui-audit (R01-R20) dan taste-loop."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1795838331,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
+            "commit": "58cecbde6a01a2c82f15a0b45be83675b7aab651"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1795351800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
+            "commit": "71c9cddc87cd7c965d64cada036ed1c1a386ec6a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-session-relay",
+      "title": {
+        "en": "Session relay",
+        "ms": "Session relay"
+      },
+      "description": {
+        "en": "Text messaging between live DSH sessions in one process: discover with session_list, send with session_send (followup, inject, or steer), review queued and held mail with session_inbox, and check delivery with session_receipts. Offline targets queue on disk and are delivered when their session opens again; no session is ever resumed behind the owner's back. Cross-workspace messages wait for receiver review. Runtime data stays on the owner's data drive (fail-closed, never written elsewhere).",
+        "ms": "Messaging teks antara session DSH yang hidup dalam satu proses: jumpa dengan session_list, hantar dengan session_send (followup, inject, atau steer), semak mel tertunggak dan ditahan melalui session_inbox, dan periksa status pengiriman melalui session_receipts. Sasaran luar talian masuk antrian pada cakera dan dihantar semasa session dibuka semula; tiada session dihidupkan semula tanpa tujuan pemilik. Mesej lintas workspace menunggu semakan penerima. Data runtime kekal pada drive data pemilik (gagal tertutup, tidak ditulis ke tempat lain)."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay"
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1796314651,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "c03576eb351530653649801b4dd56a7f672fc33b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.1",
+          "publishTimestamp": 1795204434,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "7b1fd21233d9e65b9bbcb9c529e398b041b54bb2"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1795202446,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "5a7dfb8eec782da2f98b19aa4d4136d4b886f2a4"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1795202471,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "ebe616d36ec0844a7be8ce2dc1f17fe3d96dd8c6"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1795201506,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "5dc060a1b82d26a3dfd55b92f9b4077d64db8090"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1795200095,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "3e2040dc2ce87b50fb62fc805f21223f0dceca5c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795199232,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "409d13817119b980859977ddc733bb902608dd38"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795197435,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "beba6fab0b11e8fc8b47d61cef969d25cb3f1575"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1795195602,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "157a9aa013a95ba1ebe455512f9526c54eb022c2"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795193616,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "d8cbf126b2ee6380710124a6469c9fcb214ea5e4"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-graph-bridge",
+      "title": {
+        "en": "Microsoft Graph bridge",
+        "ms": "Jambatan Microsoft Graph"
+      },
+      "description": {
+        "en": "Self-service Microsoft Graph access for every DSH session: graph_request plus SharePoint file download and upload with automatic app-only token renewal (client credentials). Secrets stay in the DSH credentials store; configuration carries references only. Outbound calls are allowlisted to graph.microsoft.com.",
+        "ms": "Akses Microsoft Graph berkhidmat-sendiri untuk setiap sesi DSH: graph_request serta muat turun dan muat naik fail SharePoint dengan pembaruan token app-only automatik (client credentials). Secret kekal dalam store kredensial DSH; konfigurasi membawa rujukan sahaja. Panggilan luar dibenarkan ke graph.microsoft.com sahaja."
+      },
+      "author": "aminfaudzi",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge"
+      },
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1795234555,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge",
+            "commit": "6dc0e4e08886b114b5e411f3b90d7170061d66ae"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795231255,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge",
+            "commit": "e6bb523be95f1a5a97aeff92a052f8d07c245934"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-coding-hooks",
+      "title": {
+        "en": "DSH Coding Hooks",
+        "ms": "DSH Coding Hooks"
+      },
+      "description": {
+        "en": "Coding discipline hooks: enforce read-before-edit so agent edits are grounded in actually-read file content.",
+        "ms": "Hook disiplin coding: paksa read-before-edit supaya edit agent berasaskan kandungan fail yang benar-benar dibaca."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks"
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1796314649,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "a646f750d2705657355c9ed6159ab3c5852d4351"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796090462,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "52e64b666172909d9b95abd6f101100f173f4166"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795527095,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "a5171a00fa66b82e87e902584206b50f73726944"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-security-guide",
+      "title": {
+        "en": "Security hard skills",
+        "ms": "Kemahiran keselamatan"
+      },
+      "description": {
+        "en": "Injects a ten-rule security curriculum into every DSH agent and adds an on-demand OWASP/ASVS guidance tool (index/get/check). Zero dependencies, read-only.",
+        "ms": "Menyuntik kurikulum 10 peraturan keselamatan ke setiap agent DSH dan menambah tool rujukan OWASP/ASVS (index/get/check). Zero dependency, read-only."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795935036,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
+            "commit": "42dd21b5cf770819ae22c4e5665615cca1638a59"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-brave-mcp",
+      "title": {
+        "en": "Brave Search MCP",
+        "ms": "Brave Search MCP"
+      },
+      "description": {
+        "en": "Mounts the Brave Search MCP server (brave_web_search) through the DSH MCP client, with credential templates and inject: tools/credentials. Configuration-only bundle; no Host code.",
+        "ms": "Memasang server MCP Brave Search (brave_web_search) melalui DSH MCP client, dengan template credential dan inject: tools/credentials. Bundle config-only; tiada kod Host."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795944565,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
+            "commit": "4e9da6dd1141b94015933869aaf1bfadd1d37344"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/amins-dsh-sdlc",
+      "title": {
+        "en": "Amin's DSH SDLC",
+        "ms": "Amin's DSH SDLC"
+      },
+      "description": {
+        "en": "Outcome-based documentation and documentation-oriented development. Twelve native SDLC skills for modular, context-rich planning, front-end-first mock processes, engineering, testing and maintenance. Release candidate; no legacy Bridge dependency.",
+        "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Dua belas skill native SDLC untuk perancangan modular, front end dengan mock processes, engineering, testing dan maintenance. Release candidate tanpa kebergantungan Bridge lama."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc"
+      },
+      "versions": [
+        {
+          "version": "1.0.0-rc.3",
+          "publishTimestamp": 1796314575,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "6a4d06cf25e2144b128cab644443c177bdce88af"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.0-rc.2",
+          "publishTimestamp": 1796312819,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "14ab7011cd7ebcf0ee7ab39c4abcbd018c7f5e8b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.0-rc.1",
+          "publishTimestamp": 1796150994,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "b3b52321437b4fedd6048f4b6949268301e64150"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "title": {
+        "en": "Amin's AI Agents Swarming",
+        "ms": "Amin's AI Agents Swarming"
+      },
+      "description": {
+        "en": "Amin's Rules: outcome-first classification, Routine/Light direct-first, early delegation for Simple/Advance/Sophisticated. Seven optional skills, no runtime locks.",
+        "ms": "Amin's Rules: klasifikasi mengikut keseluruhan outcome, Routine/Light direct-first, delegation awal untuk Simple/Advance/Sophisticated. Tujuh skill pilihan, tanpa runtime lock."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1796440830,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "9021b837cc90811712b3f4ccb33792dea2a3c951"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796387131,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "186c8595bc8313edba37b5607463e682e8bc9824"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.0-rc.2",
+          "publishTimestamp": 1796380925,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "3de6a2082701d60aa7ca6eb9eefde6825134360a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.0-rc.1",
+          "publishTimestamp": 1796380162,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "886eeb21fa2bf9cb0c15297db1acfc4468c0d2c8"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.2-rc.1",
+          "publishTimestamp": 1796368636,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "4fa919ac930997e399f6cfc510ed57cba5caac59"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.1-rc.1",
+          "publishTimestamp": 1796367964,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "5765619392042bec8f34f5523c372f9e5895dd47"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.7",
+          "publishTimestamp": 1796366376,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "2ad107fb2368880bd1ee1ea1d46cced24364e74c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.6",
+          "publishTimestamp": 1796358525,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "610d658ba180823a5f01af448816afae129f3048"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.5",
+          "publishTimestamp": 1796355830,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "385d9a9496bdb9b02ab8362f1a8c3c0d96a4f74d"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.4",
+          "publishTimestamp": 1796355152,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "a1b529bc5725a9143b4a49a564d065f81b0d5b23"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.3",
+          "publishTimestamp": 1796352926,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "ad2bceba1bbab534a865f8e5a816ac923d3b682a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.2",
+          "publishTimestamp": 1796352084,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "75f6c73215539cef80163575819e7978adfb3ce2"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.1.0-rc.1",
+          "publishTimestamp": 1796349153,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "cb9c8de4ef19805033271d1670d46d85b860d71c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-repo-2-workspace",
-   "title": {
-    "en": "Workspace dari GitHub",
-    "ms": "Workspace dari GitHub"
-   },
-   "description": {
-    "en": "Sidebar panel that clones a GitHub repository into the folder you pick every time (no default), registers the folder as a DSH workspace, and opens a new session in it. Also exposes the repo2workspace_clone tool to agents with the same no-default destination rule.",
-    "ms": "Panel sidebar yang clone repo GitHub ke folder yang kau pilih setiap kali (tiada default), daftar folder itu sebagai workspace DSH, dan terus buka sesi baru di dalamnya. Tool repo2workspace_clone turut didedahkan kepada agent dengan peraturan sama: destinasi tiada default."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace"
-   },
-   "versions": [
-    {
-     "version": "1.1.0",
-     "publishTimestamp": 1794211222,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "dc6475624b6509b4de219ca9897ce46d6c1e0dbb"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.5",
-     "publishTimestamp": 1794131034,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "7ad02d74dcd1034abb2267affa290ed8c40cf942"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.4",
-     "publishTimestamp": 1794130608,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "8675f994c4e42a5ed8d7ce6ca91e1148329d8750"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.3",
-     "publishTimestamp": 1794130138,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "f67ca9e4d20b9759751e6e1a985c2779043c29e4"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.2",
-     "publishTimestamp": 1794129804,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "27dbb573a282b35121b3d03722c557af33efaeb5"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.1",
-     "publishTimestamp": 1794129743,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "bc9a298f16602453d978df2eaca59322053f83ef"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.0",
-     "publishTimestamp": 1794129561,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-repo-2-workspace",
-      "commit": "0a6cea0bd6f18cfa3ea8bfba48990121ce7efeda"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-engineering-practices",
-   "title": {
-    "en": "DSH Engineering Practices",
-    "ms": "DSH Engineering Practices"
-   },
-   "description": {
-    "en": "Skill-first DSH engineering with preserved Superpowers-derived test-first, systematic debugging, code review and verification; five selective security, pentest, performance and forensics skills plus one subordinate workbench. v0.4.1 restores complete regression checks. Bridge v0.1.12 owns P3/P5/P8 governance.",
-    "ms": "Engineering skills DSH secara terpilih; mengekalkan Superpowers-derived test-first, debugging, code review dan verification, serta lima skills keselamatan, pentest, performance dan forensic. v0.4.1 membetulkan regression tests penuh. Bridge v0.1.12 mengawal P3/P5/P8."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices"
-   },
-   "versions": [
-    {
-     "version": "0.4.1",
-     "publishTimestamp": 1794491584,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-      "commit": "c8ccdc9b28c0d387dcf73a2301b470b6e46bab1e"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.4.0",
-     "publishTimestamp": 1794490326,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-      "commit": "426b527f2ce6ecc919c62b7657cc4ebadad73792"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.3.1",
-     "publishTimestamp": 1794488400,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-      "commit": "2361b94a1f7238d1f6050efc7a7803b76b41ce47"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.3.0",
-     "publishTimestamp": 1794486000,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-      "commit": "1d3779d5d1f401fed12c2f5dc060902e5c464104"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.0",
-     "publishTimestamp": 1794485400,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-      "commit": "8716874ade801117ca08d37b590c39631d7cf462"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794367131,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
-      "commit": "dd15a5a61149fca59ef53821fc05c684b90baf1a"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-language",
-   "title": {
-    "en": "Language (BM)"
-   },
-   "description": {
-    "en": "Injects a Malaysian language contract (BM + English, no Indonesian) into the core system prompt of every session. One compact rule, no tools, no UI.",
-    "ms": "Suntik kontrak bahasa Malaysia (BM + English, tiada Indonesia) ke tengah system prompt setiap sesi. Satu peraturan padat, tiada tool."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-language",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-language"
-   },
-   "versions": [
-    {
-     "version": "1.1.0",
-     "publishTimestamp": 1794438880,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-language",
-      "commit": "2dd3b446de0369a3dec0bd14cdbd6f1577b0fa0e"
-     }
-    },
-    {
-     "version": "1.0.0",
-     "publishTimestamp": 1794370008,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-language",
-      "commit": "04880cfa67cb342581cb801ceff47d242333abb8"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-playwright",
-   "title": {
-    "en": "dsh-playwright",
-    "ms": "dsh-playwright"
-   },
-   "description": {
-    "en": "Preview: session-isolated Microsoft Edge automation with a machine-wide broker. Each DSH session owns its own Playwright MCP and Edge plus a persistent login profile; new browsers are admitted by real resources and queue instead of evicting another session's browser. Requires installed Edge.",
-    "ms": "Pratonton: automasi Microsoft Edge terasing per sesi DSH dengan broker mesin-wide. Setiap sesi memiliki Playwright MCP dan Edge sendiri serta profil log masuk yang kekal; pelayar baharu diterima ikut sumber sebenar dan menunggu dalam baris gilir, bukan menutup pelayar sesi lain. Memerlukan Edge dipasang."
-   },
-   "author": "aminfaudzi",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright"
-   },
-   "versions": [
-    {
-     "version": "0.5.1",
-     "publishTimestamp": 1796001071,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "d6fb0b950e2861dd19c4f042cbc62149612adda6"
-     }
-    },
-    {
-     "version": "0.5.0",
-     "publishTimestamp": 1795980008,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "1c08b6421ad1c7141f2328ec593bf9ec29c00e34"
-     }
-    },
-    {
-     "version": "0.4.4",
-     "publishTimestamp": 1795543807,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "f0938c80208493341bfafeb5eb074b5a5ef0d390"
-     }
-    },
-    {
-     "version": "0.4.3",
-     "publishTimestamp": 1794463542,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "ba7ebaceb2535909534a10706c26e2aac0dec31d"
-     }
-    },
-    {
-     "version": "0.4.2",
-     "publishTimestamp": 1794461410,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "713d9272a1087d35653d8cadb190ab1a61fae4ab"
-     }
-    },
-    {
-     "version": "0.4.1",
-     "publishTimestamp": 1794458022,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "11a9226be7cea2b1f6777d8972a4b428e87242d0"
-     }
-    },
-    {
-     "version": "0.4.0",
-     "publishTimestamp": 1794415123,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
-      "commit": "8ba2507ff48667e28b77cf0769a63de72b3c65cb"
-     }
-    }
-   ],
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-playwright"
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-ui-ux-craft",
-   "title": {
-    "en": "DSH UI/UX Craft",
-    "ms": "DSH UI/UX Craft"
-   },
-   "description": {
-    "en": "Seven DSH skills plus a deterministic audit for interfaces that hold up: a shared context/decision model (13 environment axes, 4 composition classes, component-relationship and shape-change laws, trade-off tables), token architecture, state cascade, composition, responsive adaptation, visual critique and accessibility. Includes ui-audit (R01-R20) and taste-loop.",
-    "ms": "Tujuh skill DSH dan audit deterministik untuk antara muka yang bertahan: model keputusan yang dikongsi (13 paksi persekitaran, 4 kelas komposisi, hukum hubungan komponen dan perubahan bentuk, jadual trade-off), seni bina token, kontrak keadaan, komposisi, adaptasi responsif, kritik visual dan kebolehcapaian. Termasuk ui-audit (R01-R20) dan taste-loop."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft"
-   },
-   "versions": [
-    {
-     "version": "0.2.0",
-     "publishTimestamp": 1795838331,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
-      "commit": "58cecbde6a01a2c82f15a0b45be83675b7aab651"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.1",
-     "publishTimestamp": 1795351800,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
-      "commit": "71c9cddc87cd7c965d64cada036ed1c1a386ec6a"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-session-relay",
-   "title": {
-    "en": "Session relay",
-    "ms": "Session relay"
-   },
-   "description": {
-    "en": "Text messaging between live DSH sessions in one process: discover with session_list, send with session_send (followup, inject, or steer), review queued and held mail with session_inbox, and check delivery with session_receipts. Offline targets queue on disk and are delivered when their session opens again; no session is ever resumed behind the owner's back. Cross-workspace messages wait for receiver review. Runtime data stays on the owner's data drive (fail-closed, never written elsewhere).",
-    "ms": "Messaging teks antara session DSH yang hidup dalam satu proses: jumpa dengan session_list, hantar dengan session_send (followup, inject, atau steer), semak mel tertunggak dan ditahan melalui session_inbox, dan periksa status pengiriman melalui session_receipts. Sasaran luar talian masuk antrian pada cakera dan dihantar semasa session dibuka semula; tiada session dihidupkan semula tanpa tujuan pemilik. Mesej lintas workspace menunggu semakan penerima. Data runtime kekal pada drive data pemilik (gagal tertutup, tidak ditulis ke tempat lain)."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay"
-   },
-   "versions": [
-    {
-     "version": "0.4.0",
-     "publishTimestamp": 1796314651,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "c03576eb351530653649801b4dd56a7f672fc33b"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.3.1",
-     "publishTimestamp": 1795204434,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "7b1fd21233d9e65b9bbcb9c529e398b041b54bb2"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.3.0",
-     "publishTimestamp": 1795202446,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "5a7dfb8eec782da2f98b19aa4d4136d4b886f2a4"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.5",
-     "publishTimestamp": 1795202471,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "ebe616d36ec0844a7be8ce2dc1f17fe3d96dd8c6"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.4",
-     "publishTimestamp": 1795201506,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "5dc060a1b82d26a3dfd55b92f9b4077d64db8090"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.3",
-     "publishTimestamp": 1795200095,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "3e2040dc2ce87b50fb62fc805f21223f0dceca5c"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.2",
-     "publishTimestamp": 1795199232,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "409d13817119b980859977ddc733bb902608dd38"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.1",
-     "publishTimestamp": 1795197435,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "beba6fab0b11e8fc8b47d61cef969d25cb3f1575"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.0",
-     "publishTimestamp": 1795195602,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "157a9aa013a95ba1ebe455512f9526c54eb022c2"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795193616,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
-      "commit": "d8cbf126b2ee6380710124a6469c9fcb214ea5e4"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-graph-bridge",
-   "title": {
-    "en": "Microsoft Graph bridge",
-    "ms": "Jambatan Microsoft Graph"
-   },
-   "description": {
-    "en": "Self-service Microsoft Graph access for every DSH session: graph_request plus SharePoint file download and upload with automatic app-only token renewal (client credentials). Secrets stay in the DSH credentials store; configuration carries references only. Outbound calls are allowlisted to graph.microsoft.com.",
-    "ms": "Akses Microsoft Graph berkhidmat-sendiri untuk setiap sesi DSH: graph_request serta muat turun dan muat naik fail SharePoint dengan pembaruan token app-only automatik (client credentials). Secret kekal dalam store kredensial DSH; konfigurasi membawa rujukan sahaja. Panggilan luar dibenarkan ke graph.microsoft.com sahaja."
-   },
-   "author": "aminfaudzi",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge"
-   },
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge",
-   "versions": [
-    {
-     "version": "0.1.1",
-     "publishTimestamp": 1795234555,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge",
-      "commit": "6dc0e4e08886b114b5e411f3b90d7170061d66ae"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795231255,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-graph-bridge",
-      "commit": "e6bb523be95f1a5a97aeff92a052f8d07c245934"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-coding-hooks",
-   "title": {
-    "en": "DSH Coding Hooks",
-    "ms": "DSH Coding Hooks"
-   },
-   "description": {
-    "en": "Coding discipline hooks: enforce read-before-edit so agent edits are grounded in actually-read file content.",
-    "ms": "Hook disiplin coding: paksa read-before-edit supaya edit agent berasaskan kandungan fail yang benar-benar dibaca."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks"
-   },
-   "versions": [
-    {
-     "version": "0.3.0",
-     "publishTimestamp": 1796314649,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
-      "commit": "a646f750d2705657355c9ed6159ab3c5852d4351"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.0",
-     "publishTimestamp": 1796090462,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
-      "commit": "52e64b666172909d9b95abd6f101100f173f4166"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795527095,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
-      "commit": "a5171a00fa66b82e87e902584206b50f73726944"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-security-guide",
-   "title": {
-    "en": "Security hard skills",
-    "ms": "Kemahiran keselamatan"
-   },
-   "description": {
-    "en": "Injects a ten-rule security curriculum into every DSH agent and adds an on-demand OWASP/ASVS guidance tool (index/get/check). Zero dependencies, read-only.",
-    "ms": "Menyuntik kurikulum 10 peraturan keselamatan ke setiap agent DSH dan menambah tool rujukan OWASP/ASVS (index/get/check). Zero dependency, read-only."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795935036,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
-      "commit": "42dd21b5cf770819ae22c4e5665615cca1638a59"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/dsh-brave-mcp",
-   "title": {
-    "en": "Brave Search MCP",
-    "ms": "Brave Search MCP"
-   },
-   "description": {
-    "en": "Mounts the Brave Search MCP server (brave_web_search) through the DSH MCP client, with credential templates and inject: tools/credentials. Configuration-only bundle; no Host code.",
-    "ms": "Memasang server MCP Brave Search (brave_web_search) melalui DSH MCP client, dengan template credential dan inject: tools/credentials. Bundle config-only; tiada kod Host."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795944565,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
-      "commit": "4e9da6dd1141b94015933869aaf1bfadd1d37344"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/amins-dsh-sdlc",
-   "title": {
-    "en": "Amin's DSH SDLC",
-    "ms": "Amin's DSH SDLC"
-   },
-   "description": {
-    "en": "Outcome-based documentation and documentation-oriented development. Twelve native SDLC skills for modular, context-rich planning, front-end-first mock processes, engineering, testing and maintenance. Release candidate; no legacy Bridge dependency.",
-    "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Dua belas skill native SDLC untuk perancangan modular, front end dengan mock processes, engineering, testing dan maintenance. Release candidate tanpa kebergantungan Bridge lama."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc"
-   },
-   "versions": [
-    {
-     "version": "1.0.0-rc.3",
-     "publishTimestamp": 1796314575,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
-      "commit": "6a4d06cf25e2144b128cab644443c177bdce88af"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.0-rc.2",
-     "publishTimestamp": 1796312819,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
-      "commit": "14ab7011cd7ebcf0ee7ab39c4abcbd018c7f5e8b"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "1.0.0-rc.1",
-     "publishTimestamp": 1796150994,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
-      "commit": "b3b52321437b4fedd6048f4b6949268301e64150"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@dsh-plugins-by-amin/amins-ai-agents-swarming",
-   "title": {
-    "en": "Amin's AI Agents Swarming",
-    "ms": "Amin's AI Agents Swarming"
-   },
-   "description": {
-    "en": "Amin's Rules: Routine/Light direct-first, Simple focused swarm, Advance/Sophisticated strategic swarms. Request-aware collaboration, seven optional skills, no runtime locks.",
-    "ms": "Amin's Rules: Routine/Light terus oleh Main, Simple focused swarm, Advance/Sophisticated strategic swarms. Kolaborasi mengikut request, tujuh skill pilihan, tanpa runtime lock."
-   },
-   "author": "aminfaudzi",
-   "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-   "repository": {
-    "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
-   },
-   "versions": [
-    {
-     "version": "1.0.0",
-     "publishTimestamp": 1796387131,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "186c8595bc8313edba37b5607463e682e8bc9824"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.0-rc.2",
-     "publishTimestamp": 1796380925,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "3de6a2082701d60aa7ca6eb9eefde6825134360a"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.2.0-rc.1",
-     "publishTimestamp": 1796380162,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "886eeb21fa2bf9cb0c15297db1acfc4468c0d2c8"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.2-rc.1",
-     "publishTimestamp": 1796368636,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "4fa919ac930997e399f6cfc510ed57cba5caac59"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.1-rc.1",
-     "publishTimestamp": 1796367964,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "5765619392042bec8f34f5523c372f9e5895dd47"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.7",
-     "publishTimestamp": 1796366376,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "2ad107fb2368880bd1ee1ea1d46cced24364e74c"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.6",
-     "publishTimestamp": 1796358525,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "610d658ba180823a5f01af448816afae129f3048"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.5",
-     "publishTimestamp": 1796355830,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "385d9a9496bdb9b02ab8362f1a8c3c0d96a4f74d"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.4",
-     "publishTimestamp": 1796355152,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "a1b529bc5725a9143b4a49a564d065f81b0d5b23"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.3",
-     "publishTimestamp": 1796352926,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "ad2bceba1bbab534a865f8e5a816ac923d3b682a"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.2",
-     "publishTimestamp": 1796352084,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "75f6c73215539cef80163575819e7978adfb3ce2"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    },
-    {
-     "version": "0.1.0-rc.1",
-     "publishTimestamp": 1796349153,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
-      "commit": "cb9c8de4ef19805033271d1670d46d85b860d71c"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0"
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
