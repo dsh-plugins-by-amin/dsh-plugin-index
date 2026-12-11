@@ -517,6 +517,15 @@
       },
       "versions": [
         {
+          "version": "0.4.1",
+          "publishTimestamp": 1796977204,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "9364532a9bd92905264a949a4444b629c5606d59"
+          }
+        },
+        {
           "version": "0.4.0",
           "publishTimestamp": 1796314651,
           "source": {
@@ -697,6 +706,18 @@
       },
       "versions": [
         {
+          "version": "0.4.2",
+          "publishTimestamp": 1796977174,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "067f78502d7dad1fcd4026bd4800975c86974383"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
           "version": "0.4.1",
           "publishTimestamp": 1796577855,
           "source": {
@@ -829,6 +850,18 @@
       },
       "versions": [
         {
+          "version": "1.0.0-rc.4",
+          "publishTimestamp": 1796975946,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "29af97985af473456babe07622576db9192e3b3f"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
           "version": "1.0.0-rc.3",
           "publishTimestamp": 1796314575,
           "source": {
@@ -873,8 +906,8 @@
         "ms": "Amin's AI Agents Swarming"
       },
       "description": {
-        "en": "Native scoped Main/child orchestration, capability-aware delegation and independent workstreams; seven optional skills, no runtime locks.",
-        "ms": "Orchestration Main/child mengikut scope native, delegation berdasarkan capability dan workstream bebas; tujuh skill pilihan, tanpa runtime lock."
+        "en": "Swarming 3: the Claude Code collaboration model on native DSH — a strong Thinker, specialist Workers in parallel across providers by strength, repository memory under docs/swarm/, quota-aware routing, and a Swarming screen to map modes and kinds of work to models.",
+        "ms": "Swarming 3: model kolaborasi Claude Code atas DSH native — Thinker yang kuat, Worker pakar serentak merentas provider ikut kekuatan, ingatan repo dalam docs/swarm/, routing sedar quota, dan skrin Swarming untuk memetakan mod dan jenis kerja kepada model."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -882,6 +915,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "3.0.0-dev.6",
+          "publishTimestamp": 1796982539,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "19b494043f7895aebe8bfa52679effb446c20d82"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.2-rc.6"
+          }
+        },
         {
           "version": "2.3.0",
           "publishTimestamp": 1796954185,
