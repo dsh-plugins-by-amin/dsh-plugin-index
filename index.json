@@ -898,6 +898,18 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "publishTimestamp": 1797102876,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
+            "commit": "4f556a07ce539365a84c8f2b34771f54563f425b"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "0.1.0",
           "publishTimestamp": 1795944565,
           "source": {
