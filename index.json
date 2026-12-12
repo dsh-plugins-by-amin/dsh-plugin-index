@@ -2152,6 +2152,18 @@
       },
       "versions": [
         {
+          "version": "1.0.3",
+          "publishTimestamp": 1797109123,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "8b5165505972a7386eac95ab47f8249bd6c2faf2"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "1.0.2",
           "publishTimestamp": 1797108690,
           "source": {
