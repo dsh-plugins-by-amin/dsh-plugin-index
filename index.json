@@ -727,6 +727,18 @@
       },
       "versions": [
         {
+          "version": "0.5.0",
+          "publishTimestamp": 1797099660,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "bc3b684de6bcaf9645399252fc7f09268f6a7770"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
           "version": "0.4.2",
           "publishTimestamp": 1796977174,
           "source": {
