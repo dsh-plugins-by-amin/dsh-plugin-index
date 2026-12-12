@@ -928,6 +928,18 @@
       },
       "versions": [
         {
+          "version": "3.7.0",
+          "publishTimestamp": 1797046300,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "bc2a85bd2231bb18fae5252cc3aaba4875eca1f6"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.2-rc.6"
+          }
+        },
+        {
           "version": "3.6.1",
           "publishTimestamp": 1797044065,
           "source": {
