@@ -1966,6 +1966,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-claude-code-tweak",
+      "title": {
+        "en": "Claude Code Tweak",
+        "ms": "Claude Code Tweak"
+      },
+      "description": {
+        "en": "Claude Code in DSH on your Claude plan: Claude agents keep their session per work context, join Agent Teams, follow the session's permissions and AGENTS.md rules, start by resource health instead of a fixed count, and show their full process in a per-session Claude Live tab. Requires DSH 0.3.0.",
+        "ms": "Claude Code dalam DSH atas langganan Claude anda: agent Claude mengekalkan sesi bagi setiap konteks kerja, menyertai Agent Teams, mematuhi permission sesi dan peraturan AGENTS.md, bermula mengikut kesihatan sumber (bukan bilangan tetap), dan memaparkan proses penuh dalam tab Claude Live bagi setiap sesi. Memerlukan DSH 0.3.0."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797095430,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "277da20b964a7e9bb9ed70671a995451bc1e47a4"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        }
+      ]
     }
   ]
 }
