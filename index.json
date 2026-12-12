@@ -990,8 +990,8 @@
         "ms": "Amin's AI Agents Swarming (Enjin)"
       },
       "description": {
-        "en": "Swarming 5 on Amin's rules: Main talks with you and routes; a Supervisor subagent runs Workers in parallel on the Agent Teams board across DeepSeek, Ollama, Codex and Claude Code; the Thinker & Strategist directs and verifies advanced work. One session, every agent in the subagent panel, teamwork on by default. Install the screens too: Amin's AI Agents Swarming (Screens).",
-        "ms": "Swarming 5 mengikut peraturan Amin: Main berbual dengan anda dan menghala kerja; subagent Supervisor menjalankan Worker serentak di papan Agent Teams merentas DeepSeek, Ollama, Codex dan Claude Code; Thinker & Strategist mengarah dan mengesahkan kerja lanjutan. Satu sesi, setiap agent dalam panel subagent, teamwork hidup secara lalai. Pasang juga skrinnya: Amin's AI Agents Swarming (Skrin)."
+        "en": "Swarming 6 for DSH 0.3.0: Main routes; the Thinker decides what and where for every change and re-plans on your corrections and on failures; a heavy-model Supervisor runs Workers per specialty across Ollama, DeepSeek, Codex and Claude on the team board, with proof of done, one cross-vendor review and a final Thinker verification. Works with or without dsh-claude-code-tweak. Install the screens too: Amin's AI Agents Swarming (Screens).",
+        "ms": "Swarming 6 untuk DSH 0.3.0: Main menghala; Thinker menentukan apa dan di mana bagi setiap perubahan dan merancang semula atas teguran anda dan kegagalan; Supervisor model berat mengagih Worker mengikut kepakaran merentas Ollama, DeepSeek, Codex dan Claude di papan pasukan, dengan bukti siap, satu review vendor berbeza dan pengesahan akhir Thinker. Berfungsi dengan atau tanpa dsh-claude-code-tweak. Pasang skrinnya juga: Amin's AI Agents Swarming (Skrin)."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -999,6 +999,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "6.0.0-rc.1",
+          "publishTimestamp": 1797102508,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "8adc64643c2b31187056e68553fc2abfecf42d37"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "5.0.5",
           "publishTimestamp": 1797076811,
@@ -2016,8 +2028,8 @@
         "ms": "Amin's AI Agents Swarming (Skrin)"
       },
       "description": {
-        "en": "The Swarming settings screen and the Thinker · Worker tab (objectives, tasks, live Thinker and Workers) for Amin's AI Agents Swarming (Engine). Separate from the engine, so engine updates never unload the screens.",
-        "ms": "Skrin tetapan Swarming dan tab Thinker · Worker (objektif, tugasan, Thinker dan Worker secara langsung) untuk Amin's AI Agents Swarming (Enjin). Berasingan daripada enjin, jadi kemas kini enjin tak lagi menghilangkan skrin."
+        "en": "Settings screen of Amin's AI Agents Swarming 6 (DSH 0.3.0): detection, roles, specialty lanes, availability, teamwork options, the tier matrix and recent objectives.",
+        "ms": "Skrin tetapan Amin's AI Agents Swarming 6 (DSH 0.3.0): pengesanan, peranan, lane kepakaran, ketersediaan, pilihan kerja berpasukan, matrix tahap dan objektif terkini."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -2025,6 +2037,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "2.0.0-rc.1",
+          "publishTimestamp": 1797102511,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "7736d01ad58685d31b8a9a479929e569dd3e71ad"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1797051687,
