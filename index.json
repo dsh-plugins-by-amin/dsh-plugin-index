@@ -918,8 +918,8 @@
         "ms": "Amin's AI Agents Swarming (Enjin)"
       },
       "description": {
-        "en": "Swarming 4: Main manages and stays with you; each objective runs in its own Coordinator session as a parallel task graph; warm Claude Workers keep their context and rotate accounts at usage limits; concise Thinker plans; nothing is done until checked, documented and committed. Install the screens too: Amin's AI Agents Swarming (Screens).",
-        "ms": "Swarming 4: Main mengurus dan kekal bersama anda; setiap objektif berjalan dalam sesi Koordinator sendiri sebagai graf tugasan selari; Worker Claude hangat kekalkan konteks dan tukar akaun bila had penggunaan dicapai; pelan Thinker ringkas; tiada yang siap sebelum disemak, didokumen dan dikomit. Pasang juga skrinnya: Amin's AI Agents Swarming (Skrin)."
+        "en": "Swarming 5 on Amin's rules: Main talks with you and routes; a Supervisor subagent runs Workers in parallel on the Agent Teams board across DeepSeek, Ollama, Codex and Claude Code; the Thinker & Strategist directs and verifies advanced work. One session, every agent in the subagent panel, teamwork on by default. Install the screens too: Amin's AI Agents Swarming (Screens).",
+        "ms": "Swarming 5 mengikut peraturan Amin: Main berbual dengan anda dan menghala kerja; subagent Supervisor menjalankan Worker serentak di papan Agent Teams merentas DeepSeek, Ollama, Codex dan Claude Code; Thinker & Strategist mengarah dan mengesahkan kerja lanjutan. Satu sesi, setiap agent dalam panel subagent, teamwork hidup secara lalai. Pasang juga skrinnya: Amin's AI Agents Swarming (Skrin)."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -927,6 +927,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1797063862,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "e09bc1e5ac33d1a5fae021f984af13609feb6f93"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.2-rc.6"
+          }
+        },
         {
           "version": "4.0.8",
           "publishTimestamp": 1797058847,
