@@ -1012,6 +1012,18 @@
       },
       "versions": [
         {
+          "version": "6.0.0-rc.3",
+          "publishTimestamp": 1797104857,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "b82991129b43e169a9b70f6a7a49c9351043398c"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "6.0.0-rc.2",
           "publishTimestamp": 1797104385,
           "source": {
@@ -2061,6 +2073,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "2.0.0-rc.3",
+          "publishTimestamp": 1797104859,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "326ac1046467f4f89791bede4b11497e596744f7"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "2.0.0-rc.2",
           "publishTimestamp": 1797104387,
