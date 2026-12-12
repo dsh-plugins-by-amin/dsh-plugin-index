@@ -86,6 +86,15 @@
             "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
             "commit": "b5843419bc58fa35078c7917b565a53fd106f5e7"
           }
+        },
+        {
+          "version": "2.2.0",
+          "publishTimestamp": 1797100699,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-notify",
+            "commit": "4bb22fcf1c44c6c89848055295b922f56050182e"
+          }
         }
       ]
     },
@@ -466,6 +475,18 @@
             "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
             "commit": "8ba2507ff48667e28b77cf0769a63de72b3c65cb"
           }
+        },
+        {
+          "version": "0.5.3",
+          "publishTimestamp": 1797100843,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-playwright",
+            "commit": "0afcd910cef5172c672aaf01f6cd5b1ef3e2f160"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
         }
       ],
       "homepage": "https://github.com/dsh-plugins-by-amin/dsh-playwright"
@@ -665,6 +686,15 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
           }
+        },
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1797100736,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "c107d8a53eb2ee58f75faaa2e9a4304040efbe7f"
+          }
         }
       ]
     },
@@ -809,6 +839,18 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
           }
+        },
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1797100736,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-coding-hooks",
+            "commit": "7168088c4b5644dcf5a7dd4937fa777e2cf87860"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
         }
       ]
     },
@@ -862,6 +904,15 @@
             "type": "git",
             "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
             "commit": "4e9da6dd1141b94015933869aaf1bfadd1d37344"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797100910,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-brave-mcp",
+            "commit": "8b91a7ce527948c04ffa4c0daac9352b8981c69f"
           }
         }
       ]
@@ -2011,6 +2062,18 @@
             "type": "git",
             "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
             "commit": "277da20b964a7e9bb9ed70671a995451bc1e47a4"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1797100937,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "f6cc2a3a57a1d2a37b4116eb2972336d3c804fa4"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0"
