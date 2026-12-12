@@ -1012,6 +1012,18 @@
       },
       "versions": [
         {
+          "version": "6.0.0-rc.5",
+          "publishTimestamp": 1797112117,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "497562a005d94a4ea39ff87d9fadd670a58c9b61"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "6.0.0-rc.4",
           "publishTimestamp": 1797106858,
           "source": {
@@ -2086,6 +2098,18 @@
       },
       "versions": [
         {
+          "version": "2.0.0-rc.4",
+          "publishTimestamp": 1797112117,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "475ec5f3847fc438baf71927a994aa870f018def"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "2.0.0-rc.3",
           "publishTimestamp": 1797104859,
           "source": {
@@ -2151,6 +2175,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak"
       },
       "versions": [
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1797112117,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "36f788ec041d641164cc75b1d84f6dd41f8b8f61"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.0.3",
           "publishTimestamp": 1797109123,
