@@ -529,6 +529,15 @@
       },
       "versions": [
         {
+          "version": "0.5.0",
+          "publishTimestamp": 1797099654,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-session-relay",
+            "commit": "bc79a063700c66e138a4559bcb944029edc9b0fe"
+          }
+        },
+        {
           "version": "0.4.1",
           "publishTimestamp": 1796977204,
           "source": {
