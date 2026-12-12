@@ -918,8 +918,8 @@
         "ms": "Amin's AI Agents Swarming"
       },
       "description": {
-        "en": "Swarming 3: the Claude Code collaboration model on native DSH — a strong Thinker, specialist Workers in parallel across providers by strength, repository memory under docs/swarm/, quota-aware routing, and a Swarming screen to map modes and kinds of work to models.",
-        "ms": "Swarming 3: model kolaborasi Claude Code atas DSH native — Thinker yang kuat, Worker pakar serentak merentas provider ikut kekuatan, ingatan repo dalam docs/swarm/, routing sedar quota, dan skrin Swarming untuk memetakan mod dan jenis kerja kepada model."
+        "en": "Swarming 4: Main manages and stays with you; each objective runs in its own Coordinator session as a parallel task graph; warm Claude Workers keep their context and rotate accounts at usage limits; concise Thinker plans; nothing is done until checked, documented and committed. Install the screens too: Amin's AI Agents Swarming — Screens.",
+        "ms": "Swarming 4: Main mengurus dan kekal bersama anda; setiap objektif berjalan dalam sesi Koordinator sendiri sebagai graf tugasan selari; Worker Claude hangat kekalkan konteks dan tukar akaun bila had penggunaan dicapai; pelan Thinker ringkas; tiada yang siap sebelum disemak, didokumen dan dikomit. Pasang juga skrinnya: Amin's AI Agents Swarming — Screens."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -927,6 +927,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "4.0.0",
+          "publishTimestamp": 1797051687,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "dce9afbffae3c4fe09ab79a3c2b8c2831cd966cb"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.2-rc.6"
+          }
+        },
         {
           "version": "3.7.2",
           "publishTimestamp": 1797047114,
@@ -1753,6 +1765,36 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/amins-ai-agents-swarming-ui",
+      "title": {
+        "en": "Amin's AI Agents Swarming — Screens",
+        "ms": "Amin's AI Agents Swarming — Skrin"
+      },
+      "description": {
+        "en": "The Swarming settings screen and the Thinker · Worker tab (objectives, tasks, live Thinker and Workers) for Amin's AI Agents Swarming 4. Separate from the engine, so engine updates never unload the screens.",
+        "ms": "Skrin tetapan Swarming dan tab Thinker · Worker (objektif, tugasan, Thinker dan Worker secara langsung) untuk Amin's AI Agents Swarming 4. Berasingan daripada enjin, jadi kemas kini enjin tak lagi menghilangkan skrin."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797051687,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "5ac4872cf0e4b2971fc97252aece1823cba9307b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.2-rc.6"
           }
         }
       ]
