@@ -268,8 +268,8 @@
         "ms": "DSH Engineering Practices"
       },
       "description": {
-        "en": "Skill-first DSH engineering with preserved Superpowers-derived test-first, systematic debugging, code review and verification; five selective security, pentest, performance and forensics skills plus one subordinate workbench. v0.4.1 restores complete regression checks. Bridge v0.1.12 owns P3/P5/P8 governance.",
-        "ms": "Engineering skills DSH secara terpilih; mengekalkan Superpowers-derived test-first, debugging, code review dan verification, serta lima skills keselamatan, pentest, performance dan forensic. v0.4.1 membetulkan regression tests penuh. Bridge v0.1.12 mengawal P3/P5/P8."
+        "en": "Thirteen on-demand engineering skills for DSH 0.3: task intake, test-first, systematic debugging, code review, verification, secure development, data migration, API integration and release operations, plus authorized-only security assessment, penetration testing, performance/resilience and forensics, with the engineering_workbench tool. Works standalone and inside Amin's DSH SDLC.",
+        "ms": "Tiga belas skill kejuruteraan on-demand untuk DSH 0.3: task intake, test-first, debugging sistematik, code review, verifikasi, pembangunan selamat, migrasi data, integrasi API dan operasi release, serta penilaian keselamatan, pentest, prestasi/ketahanan dan forensik (hanya bila dibenarkan), dengan alat engineering_workbench. Berfungsi sendiri dan dalam Amin's DSH SDLC."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
@@ -277,6 +277,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices"
       },
       "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1797189105,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-engineering-practices",
+            "commit": "17b8c4c5699f88c64356efa926c4230d8c5eb064"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "0.4.1",
           "publishTimestamp": 1794491584,
@@ -507,6 +519,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft"
       },
       "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797189167,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-ui-ux-craft",
+            "commit": "57d90c6b1bd365bddcdd1569f566aaef7741ea64"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1795838331,
@@ -871,6 +895,18 @@
       },
       "versions": [
         {
+          "version": "0.2.0",
+          "publishTimestamp": 1797189189,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-security-guide",
+            "commit": "130e081d9c69da628fdb66f4dcb2f14235bcbf9c"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "0.1.0",
           "publishTimestamp": 1795935036,
           "source": {
@@ -936,8 +972,8 @@
         "ms": "Amin's DSH SDLC"
       },
       "description": {
-        "en": "Outcome-based documentation and documentation-oriented development. Twelve native SDLC skills for modular, context-rich planning, front-end-first mock processes, engineering, testing and maintenance. Release candidate; no legacy Bridge dependency.",
-        "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Dua belas skill native SDLC untuk perancangan modular, front end dengan mock processes, engineering, testing dan maintenance. Release candidate tanpa kebergantungan Bridge lama."
+        "en": "Outcome-based documentation and documentation-oriented development. Thirteen native SDLC skills for modular, context-rich planning, change triage, front-end-first mock processes, engineering, testing and maintenance, with decisions and lead memory in the project repository. Pairs with the sdlc-* agent presets; depends on no other plugin.",
+        "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Tiga belas skill native SDLC untuk perancangan modular, triage perubahan, front end dengan mock processes, engineering, testing dan maintenance, dengan keputusan dan ingatan lead dalam repositori projek. Sesuai dengan agent preset sdlc-*; tidak bergantung pada plugin lain."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
@@ -945,6 +981,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc"
       },
       "versions": [
+        {
+          "version": "1.0.0-rc.5",
+          "publishTimestamp": 1797189546,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "d94616f858320b7722619cad74a57beea4de9fd1"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.0.0-rc.4",
           "publishTimestamp": 1796975946,
