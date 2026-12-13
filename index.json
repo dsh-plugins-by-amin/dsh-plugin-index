@@ -998,12 +998,12 @@
     {
       "name": "@dsh-plugins-by-amin/amins-ai-agents-swarming",
       "title": {
-        "en": "Amin's AI Agents Swarming (Engine)",
-        "ms": "Amin's AI Agents Swarming (Enjin)"
+        "en": "Amin's AI Agents Swarming",
+        "ms": "Amin's AI Agents Swarming"
       },
       "description": {
-        "en": "Swarming 6 for DSH 0.3.0: Main routes; the Thinker decides what and where for every change and re-plans on your corrections and on failures; a heavy-model Supervisor runs Workers per specialty across Ollama, DeepSeek, Codex and Claude on the team board, with proof of done, one cross-vendor review and a final Thinker verification. Works with or without dsh-claude-code-tweak. Install the screens too: Amin's AI Agents Swarming (Screens).",
-        "ms": "Swarming 6 untuk DSH 0.3.0: Main menghala; Thinker menentukan apa dan di mana bagi setiap perubahan dan merancang semula atas teguran anda dan kegagalan; Supervisor model berat mengagih Worker mengikut kepakaran merentas Ollama, DeepSeek, Codex dan Claude di papan pasukan, dengan bukti siap, satu review vendor berbeza dan pengesahan akhir Thinker. Berfungsi dengan atau tanpa dsh-claude-code-tweak. Pasang skrinnya juga: Amin's AI Agents Swarming (Skrin)."
+        "en": "Swarming 7 for DSH 0.3.0, one package of ten components you switch on the Plugins page: the Swarming screen, Core (Main routes; the Thinker decides what and where; Workers run in parallel across Ollama, DeepSeek, Codex and Claude via your Claude Code subscription; the Thinker verifies), Main guard, QC (checks without a model, and an agent QC with screenshots), Independent review, Project memory (decisions, impact map, objective cards, area notes) and four skill packs (Swarming competencies, Engineering practices, UI/UX craft, Security guide). Replaces the Screens plugin and dsh-engineering-practices, dsh-ui-ux-craft and dsh-security-guide.",
+        "ms": "Swarming 7 untuk DSH 0.3.0, satu pakej sepuluh komponen yang dihidupkan di halaman Plugins: skrin Swarming, Teras (Main menghala; Thinker menentukan apa dan di mana; Worker berjalan serentak merentas Ollama, DeepSeek, Codex dan Claude melalui langganan Claude Code anda; Thinker mengesahkan), Pengawal Main, QC (semakan tanpa model, dan QC agen dengan tangkapan skrin), Review bebas, Memori projek (keputusan, peta impak, kad objektif, nota kawasan) dan empat pek kepakaran (Kompetensi Swarming, Amalan Kejuruteraan, Kraf UI/UX, Panduan Keselamatan). Menggantikan plugin Skrin serta dsh-engineering-practices, dsh-ui-ux-craft dan dsh-security-guide."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -1011,6 +1011,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "7.0.0-rc.1",
+          "publishTimestamp": 1797138138,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "1c690df3fc58abcf70748343af6409fab7163959"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "6.0.0-rc.5",
           "publishTimestamp": 1797112117,
@@ -2084,12 +2096,12 @@
     {
       "name": "@dsh-plugins-by-amin/amins-ai-agents-swarming-ui",
       "title": {
-        "en": "Amin's AI Agents Swarming (Screens)",
-        "ms": "Amin's AI Agents Swarming (Skrin)"
+        "en": "Amin's AI Agents Swarming (Screens, retired)",
+        "ms": "Amin's AI Agents Swarming (Skrin, dihentikan)"
       },
       "description": {
-        "en": "Settings screen of Amin's AI Agents Swarming 6 (DSH 0.3.0): detection, roles, specialty lanes, availability, teamwork options, the tier matrix and recent objectives.",
-        "ms": "Skrin tetapan Amin's AI Agents Swarming 6 (DSH 0.3.0): pengesanan, peranan, lane kepakaran, ketersediaan, pilihan kerja berpasukan, matrix tahap dan objektif terkini."
+        "en": "Settings screen of Swarming 6 only. Swarming 7 includes its own screen: uninstall this after updating to Swarming 7.",
+        "ms": "Skrin tetapan Swarming 6 sahaja. Swarming 7 mempunyai skrinnya sendiri: nyahpasang ini selepas mengemas kini ke Swarming 7."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
