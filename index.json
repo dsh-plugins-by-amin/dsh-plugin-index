@@ -2512,6 +2512,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "@dsh-plugins-by-amin/dsh-providers-quota",
+      "title": {
+        "en": "Provider Quota",
+        "ms": "Kuota Provider"
+      },
+      "description": {
+        "en": "Provider quota service for DSH: reads each LLM provider's remaining quota (Ollama Cloud and DeepSeek built in; other plugins register their own meters), a quota_status tool for agents, and an inject to root agents when a provider turns yellow or red.",
+        "ms": "Servis kuota provider untuk DSH: baca baki kuota setiap provider LLM (Ollama Cloud dan DeepSeek terbina; plugin lain boleh daftar meter sendiri), alat quota_status untuk ejen, dan inject kepada ejen root bila provider jadi kuning atau merah."
+      },
+      "author": "aminfaudzi",
+      "homepage": "https://github.com/dsh-plugins-by-amin/dah-providers-quota",
+      "repository": {
+        "url": "https://github.com/dsh-plugins-by-amin/dah-providers-quota"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797171967,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dah-providers-quota",
+            "commit": "1b3d9b11b153a2aa2ab5eb9b1799ab6f4097e303"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        }
+      ]
     }
   ]
 }
