@@ -1036,6 +1036,18 @@
           }
         },
         {
+          "version": "7.0.0-rc.6",
+          "publishTimestamp": 1797148739,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "06d329c60e064c4a03492d2fb755fa296bbf207b"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "7.0.0-rc.3",
           "publishTimestamp": 1797140409,
           "source": {
@@ -2254,6 +2266,18 @@
             "type": "git",
             "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
             "commit": "3252b485fe4d42af927b5f2acca3207ddd6d2e6d"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
+          "version": "1.0.8",
+          "publishTimestamp": 1797148741,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "627dca4a15f8687176e4edb9e206ab309d9fa306"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0"
