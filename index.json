@@ -2416,6 +2416,18 @@
       },
       "versions": [
         {
+          "version": "1.1.8",
+          "publishTimestamp": 1797256967,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "afbaf2e01eeacadc71c6000b9abfad24f860821a"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "1.1.7",
           "publishTimestamp": 1797251320,
           "source": {
@@ -2676,8 +2688,8 @@
         "ms": "Kuota Provider"
       },
       "description": {
-        "en": "Provider quota service for DSH: reads each LLM provider's remaining quota live, only when asked — a quota_status tool for agents, a quota service for plugins, and a Provider Quota screen. Ollama Cloud, DeepSeek and Codex built in; other plugins register their own meters. No periodic checks.",
-        "ms": "Servis kuota provider untuk DSH: baca baki kuota setiap provider LLM secara langsung bila diminta sahaja — alat quota_status untuk ejen, servis quota untuk plugin lain, dan skrin Provider Quota. Ollama Cloud, DeepSeek dan Codex terbina; plugin lain boleh daftar meter sendiri. Tiada semakan berkala."
+        "en": "Provider quota service for DSH: reads each LLM provider's remaining quota live, only when asked — a quota_status tool for agents, a quota service for plugins, and a Provider Quota screen. Ollama Cloud, DeepSeek and Codex built in; other plugins register their own meters. Agent routes: agent_route picks each agent preset's provider and model from the owner's priorities, the newest allowed model of each family and live quota. No periodic checks.",
+        "ms": "Servis kuota provider untuk DSH: baca baki kuota setiap provider LLM secara langsung bila diminta sahaja — alat quota_status untuk ejen, servis quota untuk plugin lain, dan skrin Provider Quota. Ollama Cloud, DeepSeek dan Codex terbina; plugin lain boleh daftar meter sendiri. Laluan agent: agent_route pilih provider dan model setiap preset agent ikut keutamaan owner, model terbaru yang dibenarkan bagi setiap keluarga dan kuota semasa. Tiada semakan berkala."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota",
@@ -2685,6 +2697,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota"
       },
       "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1797256963,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota",
+            "commit": "71dc279ca3362d2c4f7dcc0606ec0a7d321d88b9"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.2.0",
           "publishTimestamp": 1797218715,
