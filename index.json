@@ -984,8 +984,8 @@
         "ms": "Amin's DSH SDLC"
       },
       "description": {
-        "en": "Outcome-based documentation and documentation-oriented development. Thirteen native SDLC skills for modular, context-rich planning, change triage, front-end-first mock processes, engineering, testing and maintenance, with decisions and lead memory in the project repository. Pairs with the sdlc-* agent presets; depends on no other plugin.",
-        "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Tiga belas skill native SDLC untuk perancangan modular, triage perubahan, front end dengan mock processes, engineering, testing dan maintenance, dengan keputusan dan ingatan lead dalam repositori projek. Sesuai dengan agent preset sdlc-*; tidak bergantung pada plugin lain."
+        "en": "Outcome-based documentation and documentation-oriented development. Fourteen native SDLC skills: the methodology for routing roles, and role skills for modular, context-rich planning, change triage, front-end-first mock processes, engineering, testing and maintenance, each carrying only the standards its role needs; decisions and lead memory live in the project repository. Pairs with the sdlc-* agent presets; depends on no other plugin.",
+        "ms": "Dokumentasi berasaskan outcome dan pembangunan berpandukan dokumentasi. Empat belas skill native SDLC: metodologi untuk role yang mengagih kerja, dan skill role untuk perancangan modular, triage perubahan, front end dengan mock processes, engineering, testing dan maintenance, setiap satu membawa standard yang diperlukan role itu sahaja; keputusan dan ingatan lead dalam repositori projek. Sesuai dengan agent preset sdlc-*; tidak bergantung pada plugin lain."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
@@ -993,6 +993,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc"
       },
       "versions": [
+        {
+          "version": "1.0.0-rc.6",
+          "publishTimestamp": 1797242683,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-dsh-sdlc",
+            "commit": "5ca38ec37241f4edeab0079de943674574fa9e19"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.0.0-rc.5",
           "publishTimestamp": 1797189546,
