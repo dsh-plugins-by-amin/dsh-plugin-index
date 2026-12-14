@@ -2416,6 +2416,18 @@
       },
       "versions": [
         {
+          "version": "1.1.9",
+          "publishTimestamp": 1797257496,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-claude-code-tweak",
+            "commit": "1070126d20780203562bbd36d0851e8879a505c4"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "1.1.8",
           "publishTimestamp": 1797256967,
           "source": {
@@ -2697,6 +2709,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota"
       },
       "versions": [
+        {
+          "version": "1.3.1",
+          "publishTimestamp": 1797257498,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota",
+            "commit": "4dc9c475ccac76ee660e1acd05c2c844ae543ba5"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.3.0",
           "publishTimestamp": 1797256963,
