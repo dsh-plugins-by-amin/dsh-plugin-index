@@ -2640,8 +2640,8 @@
         "ms": "Kuota Provider"
       },
       "description": {
-        "en": "Provider quota service for DSH: reads each LLM provider's remaining quota live, only when asked — a quota_status tool for agents, a quota service for plugins, and a Provider Quota screen. Ollama Cloud and DeepSeek built in; other plugins register their own meters. No periodic checks.",
-        "ms": "Servis kuota provider untuk DSH: baca baki kuota setiap provider LLM secara langsung bila diminta sahaja — alat quota_status untuk ejen, servis quota untuk plugin lain, dan skrin Provider Quota. Ollama Cloud dan DeepSeek terbina; plugin lain boleh daftar meter sendiri. Tiada semakan berkala."
+        "en": "Provider quota service for DSH: reads each LLM provider's remaining quota live, only when asked — a quota_status tool for agents, a quota service for plugins, and a Provider Quota screen. Ollama Cloud, DeepSeek and Codex built in; other plugins register their own meters. No periodic checks.",
+        "ms": "Servis kuota provider untuk DSH: baca baki kuota setiap provider LLM secara langsung bila diminta sahaja — alat quota_status untuk ejen, servis quota untuk plugin lain, dan skrin Provider Quota. Ollama Cloud, DeepSeek dan Codex terbina; plugin lain boleh daftar meter sendiri. Tiada semakan berkala."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota",
@@ -2649,6 +2649,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota"
       },
       "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1797218715,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota",
+            "commit": "405f1387e3f9691804c8b208d015d8469835542d"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "1.1.0",
           "publishTimestamp": 1797174954,
