@@ -2854,6 +2854,18 @@
       },
       "versions": [
         {
+          "version": "1.6.3",
+          "publishTimestamp": 1797432766,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/dsh-providers-quota",
+            "commit": "c231762c52a99df8242ce7cb33628a6203d479ab"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
+        {
           "version": "1.6.2",
           "publishTimestamp": 1797432574,
           "source": {
