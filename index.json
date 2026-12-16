@@ -1074,8 +1074,8 @@
         "ms": "Amin's AI Agents Swarming"
       },
       "description": {
-        "en": "Swarming 7 for DSH 0.3.0, one package of ten components you switch on the Plugins page: the Swarming screen, Core (Main routes; the Thinker decides what and where; Workers run in parallel across Ollama, DeepSeek, Codex and Claude via your Claude Code subscription; the Thinker verifies), Main guard, QC (checks without a model, and an agent QC with screenshots), Independent review, Project memory (decisions, impact map, objective cards, area notes) and four skill packs (Swarming competencies, Engineering practices, UI/UX craft, Security guide). Replaces the Screens plugin and dsh-engineering-practices, dsh-ui-ux-craft and dsh-security-guide.",
-        "ms": "Swarming 7 untuk DSH 0.3.0, satu pakej sepuluh komponen yang dihidupkan di halaman Plugins: skrin Swarming, Teras (Main menghala; Thinker menentukan apa dan di mana; Worker berjalan serentak merentas Ollama, DeepSeek, Codex dan Claude melalui langganan Claude Code anda; Thinker mengesahkan), Pengawal Main, QC (semakan tanpa model, dan QC agen dengan tangkapan skrin), Review bebas, Memori projek (keputusan, peta impak, kad objektif, nota kawasan) dan empat pek kepakaran (Kompetensi Swarming, Amalan Kejuruteraan, Kraf UI/UX, Panduan Keselamatan). Menggantikan plugin Skrin serta dsh-engineering-practices, dsh-ui-ux-craft dan dsh-security-guide."
+        "en": "Swarming 8 for DSH 0.3: run one large objective as parallel partitions. The lead Strategist splits it in its triage only when partitions can run at the same time on separate files; one Strategist plans each partition, and Swarming's code starts every ready task at once, routed by agent_route (Claude through Claude Code Tweak), with no two tasks on the same files. Small work runs as before.",
+        "ms": "Swarming 8 untuk DSH 0.3: jalankan satu objektif besar sebagai bahagian selari. Strategist utama memecahnya dalam triage hanya bila bahagian boleh jalan serentak pada fail berasingan; satu Strategist merancang setiap bahagian, dan kod Swarming memulakan setiap tugas yang sedia serentak, dihalakan oleh agent_route (Claude melalui Claude Code Tweak), tanpa dua tugas pada fail yang sama. Kerja kecil berjalan seperti biasa."
       },
       "author": "aminfaudzi",
       "homepage": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
@@ -1083,6 +1083,18 @@
         "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming"
       },
       "versions": [
+        {
+          "version": "8.0.0",
+          "publishTimestamp": 1797422802,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-plugins-by-amin/amins-ai-agents-swarming",
+            "commit": "9a72984ee0275faa99258fff0b9871c71ea20227"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "7.0.0-rc.4",
           "publishTimestamp": 1797145471,
